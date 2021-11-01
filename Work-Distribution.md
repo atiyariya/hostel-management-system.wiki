@@ -4,7 +4,7 @@ Sabilul Haque - 18511088
 
 Documentation:
 Atiya Afra Anam Riya - 18511060
-Salim Sadman Ifti - 
-Abdulllah Al Mamun -
-Mahadee Zeem -
-Farhad Hossain -
+Salim Sadman Ifti - 18511027 
+Abdulllah Al Mamun -18511002
+Mahadee Zeem - 18511015
+Farhad Hossain - 18511029
