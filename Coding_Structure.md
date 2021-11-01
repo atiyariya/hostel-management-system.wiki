@@ -1,0 +1,1 @@
+Use lowercase letters in variable,action/filter, and function names(camelCase). Separate words via underscores.
