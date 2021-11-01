@@ -1,1 +1,1 @@
-Welcome to the hostel-management-system wiki's Page
+Welcome to the Hostel Management System Wiki's Page
